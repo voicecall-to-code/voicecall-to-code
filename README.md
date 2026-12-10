@@ -1,4 +1,4 @@
-﻿# voicecall-to-code
+# voicecall-to-code
 
 **휴대폰으로 AI와 통화하며 말한 일을, 내 컴퓨터의 AI(Claude Code)가 알아서 받아서 해 주는 무료 프로그램입니다.**
 *Say it on a voice call with Claude on your phone. Your PC's Claude Code picks it up and does it. Free.*
@@ -34,7 +34,7 @@ AI가 중간에 두 가지만 물어봅니다: ① 어느 비공개 GitHub 저�
 내가 "컴퓨터로 보내" 하면, 할 일을 한 줄로 GitHub <내 저장소>의 inbox.md 맨 아래에 추가하고, 올라갔는지 확인해서 알려 줘.
 내가 "답장 읽어 줘" 하면, 같은 저장소의 replies.md 마지막 몇 줄을 읽어 줘.
 ```
-(휴대폰 Claude에 GitHub 연결이 켜져 있어야 합니다.)
+(휴대폰 Claude가 GitHub에 **쓸 수 있는** 연결이어야 합니다. 읽기만 되는 연결도 있으니, 처음에 "시험, 컴퓨터로 보내"로 inbox.md에 줄이 실제로 생기는지 꼭 확인하세요.)
 
 ### 3단계 — 쓰기
 - 통화 중: **"내일 보고서 초안 만들어 놔, 컴퓨터로 보내"**

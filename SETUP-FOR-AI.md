@@ -13,7 +13,7 @@ when a key is needed, tell the user where to put it and let them do it.
 - Ask the user which **private** GitHub repo to use as the mailbox (an existing one cloned on this PC is fine).
   If they have none, help them create a new private repo and clone it. Never use a public repo.
 - Make sure `inbox.md` and `replies.md` exist at the repo root (create empty ones, commit, push).
-- Confirm their phone Claude app can write to that repo (GitHub connector on). If not, tell them how to turn it on.
+- Confirm the phone side can **write** to that repo: some GitHub connectors are read-only. Ask the user to try "test, send it to my PC" once and check that a line really appears in inbox.md on GitHub. If it cannot write, tell the user plainly; they need a connector or tool with write access for the phone side.
 
 ## 3. Phone instructions
 Give the user this text to paste into the phone Claude app's custom instructions (fill in the repo):
@@ -36,7 +36,8 @@ Append this block (create CLAUDE.md if missing):
 - **Phone push:** suggest a long random topic name (e.g. 24 random letters), ask them to install the ntfy app and subscribe to it,
   then add `-NtfyTopic <topic>` to the watcher/reply commands. Remind them anyone knowing the topic can read the messages.
 - **No-session mode:** only if the Claude Code CLI (`claude`) is installed and signed in. Show them this command and let them run it:
-  `schtasks /Create /SC MINUTE /MO 5 /TN voicecall-to-code /TR "powershell -NoProfile -WindowStyle Hidden -File <path>\bridge-run.ps1 -Repo <repo path>"`
+  `schtasks /Create /SC MINUTE /MO 5 /TN voicecall-to-code /TR "powershell -NoProfile -WindowStyle Hidden -File \"<path>\bridge-run.ps1\" -Repo \"<repo path>\""`
+  (the inner quotes are escaped as \" so paths with spaces work; check the task with `schtasks /Query /TN voicecall-to-code /V`)
 - **Gemini cross-check:** the user creates a free key at https://aistudio.google.com/app/apikey and adds a user environment variable
   `GEMINI_API_KEY` themselves (Windows: Start → "environment variables" → "Edit environment variables for your account" → New).
   Warn them: free-tier inputs may be used by Google to improve products, so never send private or customer data.
