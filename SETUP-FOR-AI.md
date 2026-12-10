@@ -50,4 +50,4 @@ Append this block (create CLAUDE.md if missing):
 
 ## 7. Tell the user
 - How to use it (three sentences), what it will never do on its own, and that the PC must be on.
-- License: free for personal/noncommercial use; business use needs a paid license (COMMERCIAL.md).
+- License: MIT, free for everyone including business use.

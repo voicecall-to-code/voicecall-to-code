@@ -89,7 +89,5 @@ Extras, all free: phone push via ntfy, Gemini free-tier cross-check (`bridge-ai.
 
 ## 사용 조건 / License
 
-- **개인·취미·공부·학교·공공기관: 무료** — [PolyForm Noncommercial 1.0.0](LICENSE.md)
-- **회사 업무·사업·상품에 쓰기: 유료 사용권 필요** — [COMMERCIAL.md](COMMERCIAL.md)
-
-Required Notice: Copyright 2026 voicecall-to-code
+**누구나 무료** — 개인·회사·사업 모두 무료로 쓰고, 고치고, 나눌 수 있습니다(MIT 허락서). 대신 위 저작권 줄은 지우지 말아 주세요.
+*Free for everyone, including commercial use, under the [MIT License](LICENSE).*
