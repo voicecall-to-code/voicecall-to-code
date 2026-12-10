@@ -1,0 +1,4 @@
+.seen_*
+inbox-new.txt
+.run.lock
+*.gemini-*.md
