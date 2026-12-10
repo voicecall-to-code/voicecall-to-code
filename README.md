@@ -3,7 +3,7 @@
 **휴대폰으로 AI와 통화하며 말한 일을, 내 컴퓨터의 AI(Claude Code)가 알아서 받아서 해 주는 무료 프로그램입니다.**
 *Say it on a voice call with Claude on your phone. Your PC's Claude Code picks it up and does it. Free.*
 
-![how it works](assets/demo.gif)
+![사용 모습](assets/demo-ko.gif)
 
 ```
 📱 휴대폰 음성 통화 ──적음──▶ GitHub 'inbox.md' ──1분마다 확인──▶ 💻 내 PC의 Claude Code가 처리
@@ -77,6 +77,8 @@ Windows 10/11 · PowerShell 5.1 이상 · git · Claude Code(데스크톱 앱 �
 ---
 
 ## English (short)
+
+![How it works](assets/demo-en.gif)
 
 1. Ask your PC's Claude Code: *"Clone https://github.com/voicecall-to-code/voicecall-to-code and set it up following SETUP-FOR-AI.md."*
 2. Tell your phone Claude (custom instructions): *"When I say 'send it to my PC', append the task as one line to inbox.md in <repo>; when I say 'read my replies', read the last lines of replies.md."*
