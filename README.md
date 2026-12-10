@@ -3,6 +3,8 @@
 **휴대폰으로 AI와 통화하며 말한 일을, 내 컴퓨터의 AI(Claude Code)가 알아서 받아서 해 주는 무료 프로그램입니다.**
 *Say it on a voice call with Claude on your phone. Your PC's Claude Code picks it up and does it. Free.*
 
+![how it works](assets/demo.gif)
+
 ```
 📱 휴대폰 음성 통화 ──적음──▶ GitHub 'inbox.md' ──1분마다 확인──▶ 💻 내 PC의 Claude Code가 처리
         ▲                                                               │
@@ -83,6 +85,8 @@ Windows 10/11 · PowerShell 5.1 이상 · git · Claude Code(데스크톱 앱 �
 Extras, all free: phone push via ntfy, Gemini free-tier cross-check (`bridge-ai.ps1`), no-session mode via Task Scheduler (`bridge-run.ps1`). Keep the inbox repo private; risky actions (money, posting, sending, deleting) are never done automatically.
 
 ## 만든 곳 / Made by
+
+<a href="https://namgang-spa.pages.dev"><img src="assets/namgang-logo.png" alt="남강스파앤피트니스" height="48"></a>
 
 김해 장유 **남강스파앤피트니스**가 직접 쓰려고 만들어 공개합니다. → https://namgang-spa.pages.dev
 *Built and shared by a small hot-spring & fitness business in Gimhae, Korea.*
